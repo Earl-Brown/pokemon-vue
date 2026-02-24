@@ -4,11 +4,16 @@
 
 ## Frontend
 
+### error handling
+
+
 ### Landing page
 
 #### List of pokemon
 
+
 ##### Thumbnail
+###### progressive image loading - fetch images after pokemon list is loaded
 
 ##### name
 
@@ -16,8 +21,12 @@
  (see:Profile page)
 ##### bonus features
 
-###### hover tooltip to show
-more details
+###### hover tooltip to show more details
+
+###### Infinite scrolling
+* Start with expected 60
+* set scrollbar to be aware of max count
+* dynamically load displayed window based on scroll position
 
 ###### show card as popup instead of as an extra page
 
@@ -44,8 +53,9 @@ more details
 ###### bonus features
 
 * tooltip to describe the feature
-
 * link to popup card with more feature details
+* reduce network traffic
+  * filter properties returned for individual pokemon requests
 
 ##### Bonus features
 

@@ -6,10 +6,7 @@ import LineItem from '@/components/list/line-list/line-item.vue'
 <template>
   <div>
     <LineList>
-    </LineList>
       <LineItem>Line Item 1</LineItem>
-    <NuxtRouteAnnouncer />
-    <NuxtWelcome />
-
+    </LineList>
   </div>
 </template>
