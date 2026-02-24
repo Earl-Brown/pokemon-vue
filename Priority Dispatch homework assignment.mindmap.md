@@ -118,3 +118,5 @@ more details
 ### 5:00 pm
 * audit fix finished, beginning development
 
+### 6:30
+* server-side API v1 for fetching is working
