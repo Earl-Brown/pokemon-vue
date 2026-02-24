@@ -130,3 +130,9 @@
 
 ### 6:30
 * server-side API v1 for fetching is working
+
+### 8:45
+Added search as API v2.0 using graphql
+
+At this point, 4 of my 12 hours are used.  I have 8 hours left.
+
