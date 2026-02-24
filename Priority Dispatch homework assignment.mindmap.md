@@ -106,3 +106,15 @@ more details
 ## Vue3 basics
 
 ## PokeAPI structures
+
+# Work Log
+## 2026-02-(Feb)-23
+### 10:00 - 10:30 am
+* Built out mindmap for project plan
+
+### 4:45 pm
+* initializing project
+
+### 5:00 pm
+* audit fix finished, beginning development
+
