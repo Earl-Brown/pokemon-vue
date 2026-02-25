@@ -12,7 +12,4 @@ const pageStart = ref(0)
     <h1>Priority Dispatch Homework</h1>
     <NuxtPage/>
   </header>
-  <footer>
-    <!-- add pagination controls -->
-  </footer>
 </template>
