@@ -142,3 +142,13 @@ Break for dinner
 ## 2026-07-(Feb)-24
 ### 4:45 PM
 Back at it... working on the list UI, starting with fetch behavior
+
+### 5:30 PM
+Got data coming back.  Had to defer poke-service until later.  If I resurrect it, it'll be as a composable.
+I'm not a fan of the magic string; I'd rather segregate the data provider.  My javascript approach to dependency injection.
+
+### 5:45 pm
+Decided that having line-item as a component was more complicated than it needs to be.
+
+### 6:15 pm
+Started styling the primary list
