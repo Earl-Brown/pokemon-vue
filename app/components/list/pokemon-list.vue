@@ -1,8 +1,6 @@
 <style lang="css" name="list" module src="./list.css" />
 <script setup lang="ts">
-  import { useAsyncData } from '#app';
   import { onMounted, useCssModule } from 'vue';
-import type { R } from 'vue-router/dist/router-CWoNjPRp.mjs';
 
   const classes = useCssModule()
 
@@ -19,10 +17,10 @@ import type { R } from 'vue-router/dist/router-CWoNjPRp.mjs';
   const pokemonData = ref()
   const url = ref("")
 
-  onMounted(async () => {
+  const doSearch = async() => {
     console.log(`LineList mounted with name=${name}, count=${count}, firstrecord=${firstrecord} at ${document.location.origin}`)
 
-    const href = `${document.location.origin}/api/v2.0/pokemon?name=${name}&count=${count}&firstrecord=${firstrecord}`
+    const href = computed(() => `${document.location.origin}/api/v2.0/pokemon?name=${name}&count=${count}&firstrecord=${firstrecord}`).value
     url.value = href
     try {
       const asyncResponse = await $fetch(href) as { data: { results: any[] } }
@@ -43,6 +41,12 @@ import type { R } from 'vue-router/dist/router-CWoNjPRp.mjs';
     finally {
       pending.value = false
     }
+  }
+
+  watch([name, count, firstrecord], doSearch)
+
+  onMounted(async () => {
+    await doSearch()
   })
 
 </script>
@@ -50,6 +54,7 @@ import type { R } from 'vue-router/dist/router-CWoNjPRp.mjs';
 <template>
   <!-- {{ JSON.stringify(url, null, 2) }}
   <pre>{{ JSON.stringify(pokemonData, null, 2) }}</pre> -->
+  {{ name }}: {{ count }} results starting at {{ firstrecord }}
   <div v-if="pending">Loading product...</div>
   <div v-else-if="error"><div :title="error.message">Error loading pokemon</div></div>
   <div v-else-if="pokemonData.length === 0">
