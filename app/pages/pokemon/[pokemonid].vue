@@ -10,18 +10,21 @@ import { useRoute } from 'vue-router';
   const pokemonData = ref()
   const url = ref("")
 
+  const TitleCase = (str: string) => {
+    return str.charAt(0).toUpperCase() + str.slice(1)
+  }
+
   const loadPokemon = async() => {
-
-
     const href = computed(() => `${document.location.origin}/api/v1.0/pokemon/${pokemonId.value}`).value
     url.value = href
     try {
-      const asyncResponse = await $fetch(href) as { data: { results: any[] } }
+      const asyncResponse = await $fetch(href) as {
+        abilities: any; data: { results: any[] }
+  }
       pokemonData.value = {
         ...asyncResponse,
-        formattedAbilities: asyncResponse.abilities.map((ability: any) => ability.ability.name).join(", "),
+        formattedAbilities: asyncResponse.abilities.map((ability: any) => TitleCase(ability.ability.name) ).join(", "),
         thumbnailSource: `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${pokemonId.value}.png`
-
       }
     }
     catch(err) {
@@ -30,10 +33,6 @@ import { useRoute } from 'vue-router';
     finally {
       pending.value = false
     }
-  }
-
-  const TitleCase = (str: string) => {
-    return str.charAt(0).toUpperCase() + str.slice(1)
   }
 
   onMounted(async () => {

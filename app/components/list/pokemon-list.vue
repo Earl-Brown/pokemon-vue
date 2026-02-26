@@ -2,16 +2,17 @@
 <script setup lang="ts">
   import { onMounted, useCssModule } from 'vue';
 
+  interface Props {
+    title: string,
+    count: number,
+    name: string,
+    firstrecord: number
+  }
+
+
   const classes = useCssModule()
 
-  const props = defineProps({
-    title: String,
-    count: Number,
-    name: String,
-    firstrecord: Number
-  })
-
-  const {name, count, firstrecord} = props
+  const {name, count, firstrecord} = defineProps<Props>()
   const pending = ref(true)
   const error = ref()
   const pokemonData = ref()
@@ -43,7 +44,15 @@
     }
   }
 
-  watch([name, count, firstrecord], doSearch)
+  watch(
+    () => {
+      return [name, count, firstrecord]
+    },
+
+    () => {
+    doSearch()
+  }, { deep: true}
+)
 
   onMounted(async () => {
     await doSearch()
