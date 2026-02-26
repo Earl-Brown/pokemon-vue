@@ -22,7 +22,7 @@ import type { R } from 'vue-router/dist/router-CWoNjPRp.mjs';
   onMounted(async () => {
     console.log(`LineList mounted with name=${name}, count=${count}, firstrecord=${firstrecord} at ${document.location.origin}`)
 
-    const href = `${document.location.origin}/api/v2.0/pokemon`//?name=${name}&count=${count}&firstrecord=${firstrecord}`
+    const href = `${document.location.origin}/api/v2.0/pokemon?name=${name}&count=${count}&firstrecord=${firstrecord}`
     url.value = href
     try {
       const asyncResponse = await $fetch(href) as { data: { results: any[] } }
@@ -58,8 +58,10 @@ import type { R } from 'vue-router/dist/router-CWoNjPRp.mjs';
 
   <div :class="classes.pokeList" v-else>
     <div :class="classes.pokemon" v-for="pokemon in pokemonData" :key="pokemon.id">
-      <div :class="classes.thumbnail"> <img :src="pokemon.thumbnailSource" :alt="`picture of ${pokemon.name}`" /> </div>
-      <div :class="classes.name">{{ pokemon.name }}</div>
+      <a :href="`/pokemon/${pokemon.id}`">
+         <div :class="classes.thumbnail"> <img :src="pokemon.thumbnailSource" :alt="`picture of ${pokemon.name}`" /> </div>
+         <div :class="classes.name">{{ pokemon.name }}</div>
+      </a>
     </div>
   </div>
 </template>
