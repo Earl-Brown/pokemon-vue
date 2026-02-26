@@ -69,6 +69,9 @@
     </div>
 
     <div :class="classes.pokeList" v-else>
+      <div :class="classes.count">
+        We found {{ pokemonData.length }} pokemon for you!
+      </div>
       <div :class="classes.pokemon" v-for="pokemon in pokemonData" :key="pokemon.id" :title="JSON.stringify(classes, undefined, 2)">
         <a :class="classes['poke-link']" :href="`/pokemon/${pokemon.id}`">
           <div :class="classes.thumbnail"> <img :src="pokemon.thumbnailSource" :alt="`picture of ${pokemon.name}`" /> </div>
