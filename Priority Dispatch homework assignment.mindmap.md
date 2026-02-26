@@ -171,7 +171,7 @@ Remaining in self-imposed timebox is 4.75 hours.
 ### 4:15 PM
 Refactoring for routing
 
-### 6:30
+### 6:30 PM
 Minimum Viable Project completed.  I had other comments but lost them in a rollback.
 
 I didn't keep this log as I went, but the commit history gives a feel for the progress.
@@ -181,3 +181,6 @@ Time for the day 2.25 hours
 Total time to MVP: 9.25 hours
 
 I have 2.75 hours to make it pretty.
+
+### 8:00 pm
+Looking pretty good overall.  Time to publish to git and send it in!
