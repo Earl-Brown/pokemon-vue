@@ -152,3 +152,8 @@ Decided that having line-item as a component was more complicated than it needs 
 
 ### 6:15 pm
 Started styling the primary list
+
+
+## 2026-02-(Feb)-25
+### 6:30
+Minimum Viable Project completed.  I had other comments but lost them in a rollback.
