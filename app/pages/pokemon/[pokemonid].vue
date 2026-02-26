@@ -1,13 +1,31 @@
 <style lang="css">
+button {
+  margin-top: 1em;
+  padding: 0.5em 1em;
+  font-size: 1em;
+  font-weight: 600;
+  color: white;
+  background-color: forestgreen;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.loading-lable {
+  font-size: 1.5em;
+  font-weight: 600;
+  color: green;
+}
+
 .poke-card {
   display: flex;
   flex-direction: column;
   align-items: center;
   border: 1px solid #ccc;
-  border-radius: 8px;
+  border-radius: 15px;
   padding: 16px;
   max-width: 300px;
-  margin: auto;
+  background-color:palegoldenrod;
 }
 .poke-name {
   font-size: 24px;
@@ -68,14 +86,16 @@ onMounted(async () => {
 </script>
 
 <template>
-  <div v-if="pending">Loading product...</div>
+  <div v-if="pending" class="loading-lable">Loading your pokemon!</div>
   <div v-else-if="error">
     <div :title="error.message">Error loading pokemon</div>
   </div>
   <div v-else-if="pokemonData == null">
     No results found
   </div>
-  <div v-else class="poke-card">
+  <div v-else>
+
+  <div class="poke-card">
     <h1 class="poke-name">{{ pokemonData.name }}</h1>
     <img class="poke-image" :src="pokemonData.thumbnailSource" :alt="pokemonData.name" />
     <div class="poke-stats">
@@ -87,6 +107,7 @@ onMounted(async () => {
   </div>
 
   <button @click="$router.push('/')">Back to list</button>
+</div>
   <!-- <pre>
     {{ url }}
     {{ JSON.stringify(pokemonData, null, 2) }}
