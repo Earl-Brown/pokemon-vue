@@ -7,8 +7,5 @@ const pageStart = ref(0)
 </script>
 
 <template>
-  <header>
-    <h1>Priority Dispatch Homework</h1>
-    <NuxtPage/>
-  </header>
+  <NuxtPage/>
 </template>

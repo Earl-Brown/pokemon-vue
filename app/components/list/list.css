@@ -54,6 +54,11 @@
 
 }
 
+.poke-link {
+  display: flex;
+  align-items: center;
+}
+
 .thumbnail {
   display: inline-block;
   width: 64px;
@@ -71,7 +76,7 @@
 
 .name {
   display: inline-block;
-  font-size: var(--font-size-3);
+  font-size: xx-large;
   font-weight: 600;
   color: var(--color-text);
   vertical-align: middle;

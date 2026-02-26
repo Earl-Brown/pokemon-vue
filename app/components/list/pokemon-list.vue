@@ -61,21 +61,20 @@
 </script>
 
 <template>
-  <!-- {{ JSON.stringify(url, null, 2) }}
-  <pre>{{ JSON.stringify(pokemonData, null, 2) }}</pre> -->
-  {{ name }}: {{ count }} results starting at {{ firstrecord }}
-  <div v-if="pending">Loading product...</div>
-  <div v-else-if="error"><div :title="error.message">Error loading pokemon</div></div>
-  <div v-else-if="pokemonData.length === 0">
-    No results found
-  </div>
+  <div :title="`Search for ${name} - ${count} results per page starting at ${firstrecord}`">
+    <div v-if="pending">Loading product...</div>
+    <div v-else-if="error"><div :title="error.message">Error loading pokemon</div></div>
+    <div v-else-if="pokemonData.length === 0">
+      No results found
+    </div>
 
-  <div :class="classes.pokeList" v-else>
-    <div :class="classes.pokemon" v-for="pokemon in pokemonData" :key="pokemon.id">
-      <a :href="`/pokemon/${pokemon.id}`">
-         <div :class="classes.thumbnail"> <img :src="pokemon.thumbnailSource" :alt="`picture of ${pokemon.name}`" /> </div>
-         <div :class="classes.name">{{ pokemon.name }}</div>
-      </a>
+    <div :class="classes.pokeList" v-else>
+      <div :class="classes.pokemon" v-for="pokemon in pokemonData" :key="pokemon.id" :title="JSON.stringify(classes, undefined, 2)">
+        <a :class="classes['poke-link']" :href="`/pokemon/${pokemon.id}`">
+          <div :class="classes.thumbnail"> <img :src="pokemon.thumbnailSource" :alt="`picture of ${pokemon.name}`" /> </div>
+          <div :class="classes.name">{{ pokemon.name }}</div>
+        </a>
+      </div>
     </div>
   </div>
 </template>

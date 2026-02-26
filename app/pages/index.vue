@@ -1,3 +1,8 @@
+<style lang="css">
+label {
+  padding-right: 1em;
+}
+</style>
 <script setup lang="ts">
 import LineList from '@/components/list/pokemon-list.vue'
 
@@ -8,14 +13,17 @@ const pageStart = defineModel("pageStart", { type: Number, default: 0 })
 </script>
 
 <template>
+  <div :title="`${nameFilter} - ${count} results per page starting at ${pageStart}`">Find your favorite pokemon!</div>
   <div>
     <label for="search">
-      Find a pokemon:
-      <input id="search" type="text" v-model="nameFilter" />
+      Enter pokemon name:
     </label>
-    <label for="count">Show:<input id="count" type="number" v-model="count" min="10" max="100"/> results</label>
+    <input id="search" type="text" v-model="nameFilter" />
   </div>
-    {{  nameFilter }} - {{ count }} results per page starting at {{ pageStart }}
+  <div>
+    <label for="count">How many should we show? (max of 100)</label>
+    <input id="count" type="number" v-model="count" min="10" max="100" />
+  </div>
   <div>
     <LineList title="Pokemon List" :count="count" :name="nameFilter" :firstrecord="pageStart">
     </LineList>

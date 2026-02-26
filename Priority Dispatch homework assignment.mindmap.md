@@ -153,7 +153,31 @@ Decided that having line-item as a component was more complicated than it needs 
 ### 6:15 pm
 Started styling the primary list
 
+### 7:20 pm
+Showing thumbnails and showing names.  Looks ugly, but that can wait.
+
+Remaining goals before MVP:
+* add the per-pokemon page
+* bind search input to trigger reload
+
+### 7:45 pm
+Done for the day; first thing tomorrow is refactor app.vue a bit to wrap components
+
+Time for the day: 3 hours
+Total Time: 7.25 hours.
+Remaining in self-imposed timebox is 4.75 hours.
 
 ## 2026-02-(Feb)-25
+### 4:15 PM
+Refactoring for routing
+
 ### 6:30
 Minimum Viable Project completed.  I had other comments but lost them in a rollback.
+
+I didn't keep this log as I went, but the commit history gives a feel for the progress.
+
+Time for the day 2.25 hours
+
+Total time to MVP: 9.25 hours
+
+I have 2.75 hours to make it pretty.
