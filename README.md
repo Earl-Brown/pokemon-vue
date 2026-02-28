@@ -5,40 +5,39 @@ not pretty to look at.  What you see now is a revision to make things more clear
 
 ## Requirements
 ## Frontend
-Remember error handling
+* Remember error handling
+* No styling libraries
 
 ### Landing page
 * List of pokemon
- * Thumbnail
-  * progressive image loading - fetch images after pokemon list is loaded
- * name
- * Link to profile page
- * bonus features (if I can get to them
-  * hover tooltip to show more details
-  * Infinite scrolling
-   * Start with expected 60
-   * set scrollbar to be aware of max count
-   * dynamically load displayed window based on scroll position
-  * show card as popup instead of as an extra page
+  * Thumbnail
+    * progressive image loading - fetch images after pokemon list is loaded
+  * name
+  * Link to profile page
 * Search box
+* bonus features (if I can get to them)
+   * hover tooltip to show more details
+   * Infinite scrolling
+     * Start with expected 60
+     * set scrollbar to be aware of max count
+     * dynamically load displayed window based on scroll position
+   * show card as popup instead of as an extra page
 
 ### Profile page
 * Larger picture
 * Pokemon details
- * name
- * height
- * weight
- * abilities
-  * comma-delimited string
-  * title case
-* bonus features
- * tooltip to describe the feature
- * link to popup card with more feature details
- * reduce network traffic
- * filter properties returned for individual pokemon requests
+  * name
+  * height
+  * weight
+  * abilities
+    * comma-delimited string
+    * title case
 * Back button
-
-No styling libraries
+* bonus features
+  * tooltip to describe the feature
+  * link to popup card with more feature details
+  * reduce network traffic
+  * filter properties returned for individual pokemon requests
 
 ### Components
 * Line item
@@ -46,13 +45,13 @@ No styling libraries
 
 ## backend
 * fetch service
- * https://pokeapi.co/
- * Bonus features
-  *  Cache-first fetch
+  * https://pokeapi.co/
+* Bonus features
+  * Cache-first fetch
 
 ## Tooling
 * Vue3
- https://nuxt.com/docs/getting-started/introduction
+https://nuxt.com/docs/getting-started/introduction
 * Typescript
 
 ## Rules of Engagement
@@ -64,9 +63,9 @@ No styling libraries
 
 ## Concerns
 * Learning curve
- * PokeAPI
- * TypeScript
- * Vue3
+  * PokeAPI
+  * TypeScript
+  * Vue3
 
 # Known (expected) research
 * routing
