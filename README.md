@@ -1,123 +1,81 @@
- Priority Dispatch/IAED homework assignment
+# Priority Dispatch/IAED homework assignment
+I started this project by building out a mindmap of notes from reading the project assignment.  
+Then I exported the mindmap to MarkDown format to include in the project, but that format was 
+not pretty to look at.  What you see now is a revision to make things more clear.
 
-# Requirements
-
+## Requirements
 ## Frontend
-
-### error handling
-
+Remember error handling
 
 ### Landing page
-
-#### List of pokemon
-
-
-##### Thumbnail
-###### progressive image loading - fetch images after pokemon list is loaded
-
-##### name
-
-##### Link to profile page
- (see:Profile page)
-##### bonus features
-
-###### hover tooltip to show more details
-
-###### Infinite scrolling
-* Start with expected 60
-* set scrollbar to be aware of max count
-* dynamically load displayed window based on scroll position
-
-###### show card as popup instead of as an extra page
-
-#### Search box
+* List of pokemon
+ * Thumbnail
+  * progressive image loading - fetch images after pokemon list is loaded
+ * name
+ * Link to profile page
+ * bonus features (if I can get to them
+  * hover tooltip to show more details
+  * Infinite scrolling
+   * Start with expected 60
+   * set scrollbar to be aware of max count
+   * dynamically load displayed window based on scroll position
+  * show card as popup instead of as an extra page
+* Search box
 
 ### Profile page
+* Larger picture
+* Pokemon details
+ * name
+ * height
+ * weight
+ * abilities
+  * comma-delimited string
+  * title case
+* bonus features
+ * tooltip to describe the feature
+ * link to popup card with more feature details
+ * reduce network traffic
+ * filter properties returned for individual pokemon requests
+* Back button
 
-#### Larger picture
-
-#### Pokemon details
-
-##### name
-
-##### height
-
-##### weight
-
-##### abilities
-
-###### comma-delimited string
-
-###### title case
-
-###### bonus features
-
-* tooltip to describe the feature
-* link to popup card with more feature details
-* reduce network traffic
-  * filter properties returned for individual pokemon requests
-
-##### Bonus features
-
-#### Back button
-
-### No styling libraries
+No styling libraries
 
 ### Components
-
-#### Line item
-
-#### PokeCard
+* Line item
+* PokeCard
 
 ## backend
+* fetch service
+ * https://pokeapi.co/
+ * Bonus features
+  *  Cache-first fetch
 
-### fetch service
+## Tooling
+* Vue3
+ https://nuxt.com/docs/getting-started/introduction
+* Typescript
 
-#### https://pokeapi.co/
+## Rules of Engagement
+* 12 (working) hours - timebox my efforts as a goal
+* Github - use git for tracking work and Github to share when finished
+* Regular PRs - to track work
+* MVP and build from there - remember: Make it work, then make it pretty
+* AI only as quick reference - write my own code.
 
-#### Bonus features
+## Concerns
+* Learning curve
+ * PokeAPI
+ * TypeScript
+ * Vue3
 
-##### Cache-first fetch
-
-# Tooling
-
-## Vue3
-
-### https://nuxt.com/docs/getting-started/introduction
-
-## Typescript
-
-# ROE
-
-## 12 (working) hours
-
-## Github
-
-## Regular PRs
-
-## MVP and build from there
-
-## AI only as quick reference - write my own code.
-
-# Concerns
-
-## Learning curve
-
-### PokeAPI
-
-### TypeScript
-
-### Vue3
-
-# Known research
-
-## routing
-
-## Vue3 basics
-
-## PokeAPI structures
+# Known (expected) research
+* routing
+* Vue3 basics
+* PokeAPI structures
 
 # Work Log
+I used this section to track/journal my work as I went along.
+
 ## 2026-02-(Feb)-23
 ### 10:00 - 10:30 am
 * Built out mindmap for project plan
@@ -184,3 +142,10 @@ I have 2.75 hours to make it pretty.
 
 ### 8:00 pm
 Looking pretty good overall.  Time to publish to git and send it in!
+
+Total Time taken: 
+    4.5 
+(+) 3
+(+) 3.75
+-----
+11.25 hours of development time.
